@@ -1,6 +1,6 @@
 Name:          perl-Net-DNS
 Version:       1.29
-Release:       4%{?dist}
+Release:       6%{?dist}
 Summary:       DNS resolver modules for Perl
 # Other files:          MIT
 # demo/mresolv:         GPL+ or Artistic
@@ -155,6 +155,12 @@ make test
 %{_mandir}/man3/Net::DNS::Nameserver*
 
 %changelog
+* Wed Oct 19 2022 Jitka Plesnikova <jplesnik@redhat.com> - 1.29-6
+- Resolves: rhbz#2126689
+
+* Thu Oct 13 2022 Jitka Plesnikova <jplesnik@redhat.com> - 1.29-5
+- Related: rhbz#2126689
+
 * Mon Aug 09 2021 Mohan Boddu <mboddu@redhat.com> - 1.29-4
 - Rebuilt for IMA sigs, glibc 2.34, aarch64 flags
   Related: rhbz#1991688
